@@ -4,10 +4,10 @@ import Link from "next/link";
 export function Projects() {
   const projects = [
     {
-      name: "Quadro pendências suporte",
-      description: "Quadro de pendências para o time de suporte",
-      link: "https://quadro-de-assuntos-suporte.vercel.app/",
-      image: "/images/quado_pendencias.png",
+      name: "Portifólio pessoal",
+      description: "Portifólio pessoal para um design renovado e moderno",
+      link: "https://igorbazan.com/",
+      image: "/images/portifolio-design.png",
     },
     {
       name: "Geladinho do Pix",

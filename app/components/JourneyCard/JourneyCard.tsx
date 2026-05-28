@@ -19,15 +19,16 @@ export function JourneyCard() {
     {
       ano: "2022 - 2023",
       texto:
-        "Início minha jornada como Desenvolvedor Júnior e avanço como Dev Pleno. Flexibilidade e desafios se misturam nessa fase da minha vida! Aprendendo a trabalhar em equipe, lidar com prazos e desenvolver soluções criativas para problemas complexos.",
+        "Início minha jornada como Desenvolvedor Júnior e avanço em meus conhecimentos de Front end e Backend. Flexibilidade e desafios se misturam nessa fase da minha vida! Aprendendo a trabalhar em equipe, lidar com prazos e desenvolver soluções criativas para problemas complexos.",
       position: "top",
     },
     {
-      ano: "2024 - 2025",
+      ano: "2024 - Atualmente",
       texto:
-        "Sonhada vaga como Desenvolvedor Sênior. Após anos de dedicação e aprendizado, chego ao meu objetivo de me tornar um desenvolvedor sênior, pronto para enfrentar novos desafios e contribuir com projetos inovadores.",
-      position: "bottom",
+        "Atualmente trabalho como Desenvolvedor Fullstack, desenvolvendo soluções inovadoras e criativas para problemas complexos, voltados para area financeira, eccommerce e Logística.Tambem atuo na migração de sistemas legados para novas tecnologias, utilizando as melhores práticas de desenvolvimento e arquitetura de software.",
+      position: "top",
     },
+
   ];
 
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -88,9 +89,8 @@ export function JourneyCard() {
                 className="flex flex-col items-center min-w-[16rem] sm:min-w-[20rem] relative z-10"
               >
                 <div
-                  className={`bg-blue-900 text-white rounded-xl shadow-lg p-4 text-sm ${
-                    evento.position === "top" ? "mt-20" : "mb-20"
-                  }`}
+                  className={`bg-blue-900 text-white rounded-xl shadow-lg p-4 text-sm ${evento.position === "top" ? "mt-20" : "mb-20"
+                    }`}
                 >
                   {evento.texto}
                 </div>
